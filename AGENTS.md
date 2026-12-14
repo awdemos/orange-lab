@@ -65,3 +65,7 @@ Even if the change seems straightforward, these signals may indicate the current
 - **Applications** use the Application class for Kubernetes resources (including namespaces and storage for Helm charts).
 - **Writing TypeScript** (components, stacks, `@orangelab/pulumi` library): follow the `code-conventions` skill.
 - **Writing docs** (component `<app>.md`, stack `README.md`): follow the `document-app` / `document-module` skills.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
